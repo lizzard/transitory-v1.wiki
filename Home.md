@@ -7,6 +7,7 @@ Welcome to the wiki for the interactive fiction game, Transitory!
 * examine [something] : look at something more closely. shows a long description.
 * exit: get out of a vehicle or enclosed space, like a box
 * exits: lists all the exits from the room you're in
+* friends: lists all the characters you've connected with in the game
 * go [direction]: east, west, north, south, up, down, in, out
 * help: shows you a help menu
 * hints: shows a hint menu with spoilers
@@ -19,6 +20,7 @@ Welcome to the wiki for the interactive fiction game, Transitory!
 * tap: tap or sweep with a long cane to explore if your character is blind or low vision
 * w: short for go west
 * wear [something]: wear something on your body. After you wear it, try examining yourself and looking at your inventory.
+* works: lists all the artworks you've experienced in the game
 * x: short for examine
 
 
