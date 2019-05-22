@@ -14,26 +14,31 @@ That includes the areas around Mission 24th and Mission 16th BART stations.
 You can walk along Mission between these two stations, but you can't go on the train yet. 
  
 ## Some commands useful for starting to play the game
-
-* d: short for go down
-* e: short for go east
 * examine [something] : look at something more closely. shows a long description.
 * exit: get out of a vehicle or enclosed space, like a box
 * exits: lists all the exits from the room you're in
 * friends: lists all the characters you've connected with in the game
 * go [direction]: east, west, north, south, up, down, in, out
 * help: shows you a help menu
-* hints: shows a hint menu with spoilers
+* hint: shows a hint menu with spoilers
+* inventory: show what you're carrying and wearing
 * look: shows the description of the room you're in 
-* n: short for go north
 * open: open a closed thing.
-* s: short for go south
 * read [something] : works just like examine
 * take [something]: pick up an object
 * tap: tap or sweep with a long cane to explore if your character is blind or low vision
-* w: short for go west
 * wear [something]: wear something on your body. After you wear it, try examining yourself and looking at your inventory.
 * works: lists all the artworks you've experienced in the game
+
+Shortcut commands
+* i: inventory 
+* l: look
+* d or down: short for go down
+* e or east: short for go east
+* n: short for go north
+* s: short for go south
+* w: short for go west
 * x: short for examine
+
 
 
