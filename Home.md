@@ -1,5 +1,18 @@
 Welcome to the wiki for the interactive fiction game, Transitory!
 
+It's a text adventure game set in the San Francisco Bay Area, in and around the BART train system.
+
+You, the Traveller, will encounter interesting locations, people, and artworks. Your point of view can be wheeled or walking, sighted or blind, hearing or Deaf. As your connections grow and deepen, magic and time travel open new ways for your character to experience the world. 
+
+And, as you the actual person, the player, wander this fictional world, you may be able to go to some of the real world locations and notice things in a new way.  
+
+==Introduction==
+The first part of the game is ready for playtesting. 
+
+That includes the areas around Mission 24th and Mission 16th BART stations. 
+
+You can walk along Mission between these two stations, but you can't go on the train yet. 
+ 
 ==Some commands useful for starting to play the game==
 
 * d: short for go down
