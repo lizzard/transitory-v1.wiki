@@ -13,7 +13,7 @@ That includes the areas around Mission 24th and Mission 16th BART stations.
 
 You can walk along Mission between these two stations, but you can't go on the train yet. 
  
-##Some commands useful for starting to play the game
+## Some commands useful for starting to play the game
 
 * d: short for go down
 * e: short for go east
